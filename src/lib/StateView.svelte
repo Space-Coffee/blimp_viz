@@ -10,7 +10,7 @@
 	let base_altitude: null | number = $state(null);
 	let tween_altitude = new Tween(0.0);
 	let tween_heading = new Tween(0.0);
-	let tween_vertical_speed = new Tween(0.0, {duration: 3000});
+	let tween_vertical_speed = new Tween(0.0, {duration: 500});
 	let tween_roll = new Tween(0.0);
 	let tween_pitch = new Tween(0.0);
 	let tween_speed = new Tween(0.0);
